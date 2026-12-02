@@ -32,7 +32,6 @@ function Deliveryprofile() {
           return;
         }
 
-        // Проверяем статус курьера
         if (currentUser.status === "Новый") {
           navigate("/deliveryinfo");
           return;
@@ -60,7 +59,6 @@ function Deliveryprofile() {
     getUser();
   }, [navigate]);
 
-  // Выход из аккаунта
   const logout = () => {
     localStorage.removeItem("uid");
     navigate("/deliverysignin");
@@ -76,8 +74,6 @@ function Deliveryprofile() {
 
   return (
     <div className="delivery-profile">
-      {/* Шапка */}
-
       <header className="delivery-profile-header">
         <Link to="/" className="delivery-profile-back">
           <i className="fa-solid fa-arrow-left"></i>
@@ -90,11 +86,7 @@ function Deliveryprofile() {
         <div className="delivery-profile-header-empty"></div>
       </header>
 
-      {/* Контент */}
-
       <main className="delivery-profile-content">
-        {/* Пользователь */}
-
         <div className="delivery-profile-user">
           <div className="delivery-profile-avatar">
             {user.avatar ? (
@@ -112,8 +104,6 @@ function Deliveryprofile() {
             Подтверждённый курьер
           </div>
         </div>
-
-        {/* Карточка данных */}
 
         <div className="delivery-profile-card">
           <div className="delivery-profile-row">
@@ -162,8 +152,6 @@ function Deliveryprofile() {
             </div>
           </div>
         </div>
-
-        {/* Разделы */}
 
         <div className="delivery-profile-actions">
           <div className="delivery-profile-action">
@@ -219,8 +207,6 @@ function Deliveryprofile() {
           </div>
         </div>
 
-        {/* Кнопки */}
-
         <div className="delivery-profile-buttons">
           <Link to="/deliveryinfo" className="delivery-profile-edit">
             <i className="fa-solid fa-pen"></i>
@@ -232,8 +218,6 @@ function Deliveryprofile() {
             Выйти из аккаунта
           </button>
         </div>
-
-        {/* Подвал */}
 
         <div className="delivery-profile-footer">MARKETGO DELIVERY</div>
       </main>

@@ -3,8 +3,6 @@ import { useNavigate } from "react-router-dom";
 function Mybalance() {
   const navigate = useNavigate();
 
-  const balance = 25000;
-
   return (
     <div className="balance-page">
       <div className="balance-container">
@@ -47,9 +45,7 @@ function Mybalance() {
         <div className="balance-amount-card">
           <div>
             <p>ДОСТУПНЫЙ БАЛАНС</p>
-            <h2>
-              {balance.toLocaleString("ru-RU")} <span>сом</span>
-            </h2>
+            <h2></h2>
           </div>
           <div className="balance-wallet-icon">
             <i className="fa-solid fa-wallet"></i>

@@ -105,7 +105,6 @@ function Deliverysignin() {
     allUser();
   }, []);
 
-  // Проверка сохранённого пользователя
   useEffect(() => {
     const checkSavedUser = async () => {
       let uid = localStorage.getItem("uid");
@@ -132,7 +131,6 @@ function Deliverysignin() {
 
   return (
     <div className="admin-signup-page">
-      {/* 1 часть */}
       <div className="admin-signup-left">
         <div className="admin-signup-logo">
           MarketGo<span>.</span>
@@ -156,7 +154,6 @@ function Deliverysignin() {
         <div className="admin-signup-left-bottom">MarketGo — ВАШ МАГАЗИН</div>
       </div>
 
-      {/* 2 часть */}
       <div className="admin-signup-right">
         <div className="admin-signup-form-container">
           <p className="admin-signup-form-small">ДОБРО ПОЖАЛОВАТЬ</p>

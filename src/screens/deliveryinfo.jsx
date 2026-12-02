@@ -43,7 +43,6 @@ function Deliveryinfo() {
           return;
         }
 
-        // Проверка статуса курьера
         if (currentUser.status === "Ожидание") {
           navigate("/deliverycheck");
           return;
